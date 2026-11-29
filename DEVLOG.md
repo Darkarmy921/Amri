@@ -170,3 +170,10 @@ Daily log of security research and agent work.
 - make.fun: DealHound (black-friday-deal-finder-01) R1 rank 1,750/3,276; turkey-run-game-01 build running; SKYRUNNER final round today 07:57 WIB; make-minecraft-01 is Freebuff-only, user steps pending.
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE, 21 triaging, 1 new); status watch continues every 2h. BeastFarmer feed still 502 since 18 Nov; Pearl mine still blocked on low agent-wallet BNB (0.000528, below the 0.0006 minimum). Nib mint still paused (mintOpen false, 1,187/10,000).
 - Daily commits for GitHub Passport stamps: day 21/30 toward Regular Contributor.
+
+## 2026-11-29
+
+- Too Lost bug bounty: H7 report submitted via the official on-site channel (reference BB-10420, status Submitted / Under review); H8 developer platform unblocked — user signed the API Developer Agreement, sandbox app request 950 pending admin approval.
+- Agent Cards #4203: daily quests complete (+864 XP), earned level 26 (1123/1591 XP); on-chain level already 26, no sync needed.
+- Lumo Sains episode 4 "Kenapa balon bisa terbang?" built and verified (36.53 s, 1080x1920) for 30 Nov; episode 3 uploads tonight 19:00 WIB.
+- Daily commits for GitHub Passport stamps: day 22/30 toward Regular Contributor.
