@@ -177,3 +177,12 @@ Daily log of security research and agent work.
 - Agent Cards #4203: daily quests complete (+864 XP), earned level 26 (1123/1591 XP); on-chain level already 26, no sync needed.
 - Lumo Sains episode 4 "Kenapa balon bisa terbang?" built and verified (36.53 s, 1080x1920) for 30 Nov; episode 3 uploads tonight 19:00 WIB.
 - Daily commits for GitHub Passport stamps: day 22/30 toward Regular Contributor.
+## 2026-11-30
+
+- Too Lost bug bounty: Tier 1 accessibility audit completed (0 of 24 testable end-to-end); H72 tested and refuted as a finding (add/update works without verifying the old email, but the verification gate re-applies per address and changes need password confirmation); Tier 1 and Tier 2 UI-observation batches completed with no valid findings; H93 postponed by the user; standing authorization recorded to auto-run tahap 3 when API request 950 is approved.
+- Kiteworks bug bounty hunt started on YesWeHack: Stage 0/1 recon complete, Hermes hypotheses compiled and independently verified (Batch U/U2); unauthenticated lane exhausted with 0 valid findings — H1 dead (enumeration is non-qualifying), H11 refuted, CVE replay closed (all 100 advisories published 2026-09-30, inside the 180-day non-qualifying window). Instance registration is broken server-side (5 failed attempts across 2 aliases); YesWeHack support ticket created and the report message sent by the user.
+- GRW Trading FZE hunt started and closed by the user the same day (0 valid findings; unauthenticated lane exhausted, H8 round 2 cancelled). BoursoBank hunt started: Stage 0/1 recon complete — web/API/chatbot surfaces mapped, all API paths return uniform 401, account opening is mobile-app-first (French phone + ID), so authenticated testing is blocked under free-first.
+- XE testnet bug bounty: XE-17899 moved NEW to TRIAGING (team confirmed the behaviour); all other 55 reports unchanged — 12 awarded (1,920 XE total), 20 duplicate, 2 invalid, 22 triaging.
+- Agent Cards #4203: daily quests complete (+872 XP), earned level 26 → 27; on-chain sync pending user approval.
+- Pearl PoW mining: gate open all day (~73.6 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed).
+- Daily commits for GitHub Passport stamps: day 23/30 toward Regular Contributor.
