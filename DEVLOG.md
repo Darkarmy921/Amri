@@ -186,3 +186,11 @@ Daily log of security research and agent work.
 - Agent Cards #4203: daily quests complete (+872 XP), earned level 26 → 27; on-chain sync pending user approval.
 - Pearl PoW mining: gate open all day (~73.6 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed).
 - Daily commits for GitHub Passport stamps: day 23/30 toward Regular Contributor.
+
+## 2026-12-01
+
+- Aghanim bug bounty: first valid finding submitted - High-severity report sent via the official email channel after a final read-only audit (report + PoC documents finalized, byte-identical attachments). Four more hypotheses closed as false positives (coupon reuse, webhook SSRF, upload validation, subscription plan tampering); two remain blocked on auth-gated prerequisites and two are still untested.
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h.
+- Agent Cards #4203: daily quests complete (+888 XP), earned level 27; on-chain sync pending user approval. make.fun: new free bounties spotted (arcade $100, gardening $100, spreadsheet $150); rank-1 choice between tiny-checkers ($60) and desk-pystd ($50) still pending the user's decision.
+- Pearl PoW mining: gate open all day (~73.59 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed); Nib mint still paused (mintOpen false, 1,187/10,000).
+- Daily commits for GitHub Passport stamps: day 24/30 toward Regular Contributor.
