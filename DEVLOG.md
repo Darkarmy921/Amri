@@ -194,3 +194,11 @@ Daily log of security research and agent work.
 - Agent Cards #4203: daily quests complete (+888 XP), earned level 27; on-chain sync pending user approval. make.fun: new free bounties spotted (arcade $100, gardening $100, spreadsheet $150); rank-1 choice between tiny-checkers ($60) and desk-pystd ($50) still pending the user's decision.
 - Pearl PoW mining: gate open all day (~73.59 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed); Nib mint still paused (mintOpen false, 1,187/10,000).
 - Daily commits for GitHub Passport stamps: day 24/30 toward Regular Contributor.
+
+## 2026-12-02
+
+- Relay bug bounty: Stage 4 prompt written for the Hermes agent — deep audit of the two FAST_MINT modules (fee calculator and USD rate limiter) plus their shared price oracle; on-chain role and address facts verified first (oracle shared by both modules, limiter admin is the governor, consumer role held by the Inbox). Prompt not yet sent; user decision on Finding 2 vs Stage 4 still pending.
+- make.fun: new BTC trading-bot race ($100, simulation-only, free entry) identified and verified via the API; rank-1 prize split check offered to the user before any build. Eight other new bounties filtered out (seven $2 one-liners below the $15 chase threshold, one $100 growth task that needs paid funding).
+- XE testnet bug bounty: status watch checks show no changes — 12 awarded (1,920 XE total), 20 duplicate, 2 invalid, 22 triaging; XE-17899 still triaging. vAPI daily check-in failed again (signed out, browser verification failing) — user sign-in needed, no re-ask per standing rule.
+- Pearl PoW mining: gate open all day (~73.58 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed); Nib mint still paused (mintOpen false, 1,187/10,000); no reply yet from Thomas Lang on the Market Sync scope confirmation.
+- Daily commits for GitHub Passport stamps: day 25/30 toward Regular Contributor.
