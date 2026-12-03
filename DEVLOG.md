@@ -202,3 +202,12 @@ Daily log of security research and agent work.
 - XE testnet bug bounty: status watch checks show no changes — 12 awarded (1,920 XE total), 20 duplicate, 2 invalid, 22 triaging; XE-17899 still triaging. vAPI daily check-in failed again (signed out, browser verification failing) — user sign-in needed, no re-ask per standing rule.
 - Pearl PoW mining: gate open all day (~73.58 PEARL) but still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out again (QR re-login needed); Nib mint still paused (mintOpen false, 1,187/10,000); no reply yet from Thomas Lang on the Market Sync scope confirmation.
 - Daily commits for GitHub Passport stamps: day 25/30 toward Regular Contributor.
+
+## 2026-12-03
+
+- Archer bug bounty: final report submitted 01:06 WIB after user approval; awaiting the vendor's reply (promised within 24h). A companion finding was killed as a false positive in adversarial review, leaving one submission candidate.
+- mod.io bug bounty hunt started (~05:31 WIB, user-picked target): program scope and reward tiers mapped; recon in progress with Hermes as second reviewer.
+- Agent Cards #4203: daily quests complete (+912 XP), earned level 28 (1416/1778 XP); on-chain sync pending user approval.
+- XE testnet bug bounty: status watch checks show no changes — 12 awarded (1,920 XE total), 20 duplicate, 2 invalid, 22 triaging; XE-17899 still triaging.
+- Pearl PoW mining: gate open (~73.58 PEARL) but mine still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out; vAPI daily check-in failed again (browser signed out).
+- Daily commits for GitHub Passport stamps: day 26/30 toward Regular Contributor.
