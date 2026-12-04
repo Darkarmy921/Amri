@@ -211,3 +211,12 @@ Daily log of security research and agent work.
 - XE testnet bug bounty: status watch checks show no changes — 12 awarded (1,920 XE total), 20 duplicate, 2 invalid, 22 triaging; XE-17899 still triaging.
 - Pearl PoW mining: gate open (~73.58 PEARL) but mine still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out; vAPI daily check-in failed again (browser signed out).
 - Daily commits for GitHub Passport stamps: day 26/30 toward Regular Contributor.
+
+## 2026-12-04
+
+- Airbnb bug bounty hunt: started and closed by the user the same day. Stage 0/1 recon complete (233 hypotheses, top money-first: checkout price tampering, payout redirect, AI-assistant refund); HotelTonight test-env control booking completed at $567 (matches pre-purchase total); AI-assistant free lane exhausted with 6/6 correct refusals; date-inversion, no-payment-method checkout and 2017 IDOR endpoints refuted; price-tampering variants refuted (server re-prices, totals unchanged). Nothing submitted, no trial report spent.
+- Too Lost bug bounty: $5 reward received (H56) and withdrawn to PayPal (fee $1.14, net $3.86, pending review); PayPal payout link confirmed connected with no PayPal-side verification observed. H93 report completed through three review revisions; user verdict PARTIALLY VALID, status HOLD - do not submit. Critical-area mapping answered; free Valerie AI testing delegated, results pending.
+- Archer bug bounty: 24h reply window for the submitted Registry Grief report closed with no vendor reply; no follow-up sent, per standing rule.
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Agent Cards #4203 daily quest run blocked (session expired, re-login needed).
+- Pearl PoW mining: gate open (~73.57 PEARL) but mine still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out; vAPI daily check-in failed again (browser signed out, wallet reconnect needed).
+- Daily commits for GitHub Passport stamps: day 27/30 toward Regular Contributor.
