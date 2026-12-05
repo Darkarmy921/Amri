@@ -220,3 +220,11 @@ Daily log of security research and agent work.
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Agent Cards #4203 daily quest run blocked (session expired, re-login needed).
 - Pearl PoW mining: gate open (~73.57 PEARL) but mine still blocked on low agent-wallet BNB (0.00051253, below the 0.0006 minimum); BeastFarmer monitor feed still HTTP 502 since 2026-11-18 and baw logged out; vAPI daily check-in failed again (browser signed out, wallet reconnect needed).
 - Daily commits for GitHub Passport stamps: day 27/30 toward Regular Contributor.
+
+## 2026-12-05
+
+- Patchstack report outcome confirmed: the report submitted 2026-12-04 was marked duplicate (another researcher reported first) - no bounty, no CVE credit; lane closed.
+- Kujicrypto free claims completed: Agent ID bonus Round 3 (100 limited points) and Round 4 (1 Seat Game ticket) claimed via signature-only flow; the ticket was boarded on Seat Game car #4 (Luxury Coach, 1 BNB pool), transaction verified on-chain; result pending until the car fills.
+- Euronodes hunt resumed: user reports the account was created; login verification still pending (no welcome email yet). Agent Cards #4203 daily quest blocked for a second day (session expired, re-login needed).
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging). BeastFarmer feed still HTTP 502 (~17 days); Pearl mine still blocked on low agent-wallet BNB (0.00050191, below the 0.0006 minimum); Nib mint still paused.
+- Daily commits for GitHub Passport stamps: day 28/30 toward Regular Contributor.
