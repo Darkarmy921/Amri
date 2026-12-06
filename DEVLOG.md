@@ -228,3 +228,11 @@ Daily log of security research and agent work.
 - Euronodes hunt resumed: user reports the account was created; login verification still pending (no welcome email yet). Agent Cards #4203 daily quest blocked for a second day (session expired, re-login needed).
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging). BeastFarmer feed still HTTP 502 (~17 days); Pearl mine still blocked on low agent-wallet BNB (0.00050191, below the 0.0006 minimum); Nib mint still paused.
 - Daily commits for GitHub Passport stamps: day 28/30 toward Regular Contributor.
+
+## 2026-12-06
+
+- Pearl PoW mining: mine executed successfully 05:19 WIB (+73.56296510 PEARL, tx verified on-chain, balance 524.83 -> 598.39 PEARL); next mine only after the 20h guard expires ~2026-12-07 01:19 WIB.
+- BNESIM bug bounty started (target switch from Cryptohopper): program read (max EUR 500/submission); both researcher accounts created free (Owner amri28, Bsatu bsatu); Stage 0/1 recon done, 15 hypotheses planned. H5 admin endpoints refuted (403 Staff role required), H6 OTP replay refuted (single-use), H14 subdomain takeover refuted; cross-email OTP variant inconclusive (rate limit, then browser safety refusal). 0 confirmed findings so far.
+- Cryptohopper closed: verified-developer status approved, but app creation requires an active bot subscription - the free trial does not count; user declined the paid route, so the API/OAuth lane is closed.
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Nib mint still paused (1,187/10,000); BeastFarmer feed still HTTP 502 (~18 days); Agent Cards #4203 daily quest blocked a third day (session expired, re-login needed).
+- Daily commits for GitHub Passport stamps: day 29/30 toward Regular Contributor.
