@@ -236,3 +236,12 @@ Daily log of security research and agent work.
 - Cryptohopper closed: verified-developer status approved, but app creation requires an active bot subscription - the free trial does not count; user declined the paid route, so the API/OAuth lane is closed.
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Nib mint still paused (1,187/10,000); BeastFarmer feed still HTTP 502 (~18 days); Agent Cards #4203 daily quest blocked a third day (session expired, re-login needed).
 - Daily commits for GitHub Passport stamps: day 29/30 toward Regular Contributor.
+
+## 2026-12-07
+
+- Pearl PoW mining: mine #9 executed 01:46 WIB (+73.56055356 PEARL, tx verified on-chain, balance 598.39 -> 671.95 PEARL); next mine only after the 20h guard expires ~21:46 WIB.
+- Octra bug bounty: F-034 report (underpriced opcode, effort accounting mismatch) validated Medium after independent code and arithmetic verification; report package SHA-verified and submitted via GitHub private vulnerability reporting (GHSA-r3w2-hv3q-h8rc), status Triage.
+- SAFE-21 resubmission sent to the Safe Foundation bounty channel after the program's stated relaunch date; awaiting triage reply.
+- Gladia bug bounty: 3-proof audit closed the remaining items (voice profiles, email change) — 0 valid findings, hunt stays closed.
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Nib mint still paused (1,187/10,000); BeastFarmer feed still HTTP 502 (~19 days); Agent Cards #4203 daily quest blocked a third day (session expired, re-login needed); vAPI daily check-in failed again (browser signed out).
+- Daily commits for GitHub Passport stamps: day 30/30 toward Regular Contributor.
