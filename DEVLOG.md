@@ -245,3 +245,12 @@ Daily log of security research and agent work.
 - Gladia bug bounty: 3-proof audit closed the remaining items (voice profiles, email change) — 0 valid findings, hunt stays closed.
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE total, 20 duplicate, 2 invalid, 22 triaging); status watch continues every 2h. Nib mint still paused (1,187/10,000); BeastFarmer feed still HTTP 502 (~19 days); Agent Cards #4203 daily quest blocked a third day (session expired, re-login needed); vAPI daily check-in failed again (browser signed out).
 - Daily commits for GitHub Passport stamps: day 30/30 toward Regular Contributor.
+
+## 2026-12-09
+
+- Bug bounty target shortlist round 2: Glia and Midas researched and re-checked live; Ultra.cc dropped after a live price check showed no free trial (cheapest plan EUR 6.50/month, violates free-first); user confirmed the drop and has not picked a target yet — no hunt started.
+- Site123 re-checked at the user's request: live bug bounty policy still gone (404 on all disclosure pages), do not test without a live policy; rewards table (markdown + PNG) built and delivered at the user's request.
+- SAFE-21: full closure auto-reply read and reported; relaunched rules require a 1,337 SAFE bond (about $83) before email — user deferred the decision, no resend.
+- Pearl PoW mining: gate open (~73.55 PEARL) but mine still blocked — wallet logged out since 2026-12-07, QR re-login needed; a code-hash alarm was corrected as a false positive (verified Keccak-256 hashes match).
+- XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE, 20 duplicate, 2 invalid, 22 triaging); status watch continues. BeastFarmer feed still HTTP 502 (~21 days); Nib mint still paused (1,187/10,000); Agent Cards #4203 daily quest blocked a 6th day (session expired); vAPI daily check-in failed again (browser signed out).
+- Daily commits for GitHub Passport stamps: day 31/60 toward Active Developer.
