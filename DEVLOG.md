@@ -254,3 +254,11 @@ Daily log of security research and agent work.
 - Pearl PoW mining: gate open (~73.55 PEARL) but mine still blocked — wallet logged out since 2026-12-07, QR re-login needed; a code-hash alarm was corrected as a false positive (verified Keccak-256 hashes match).
 - XE testnet bug bounty: all 56 reports unchanged (12 awarded 1,920 XE, 20 duplicate, 2 invalid, 22 triaging); status watch continues. BeastFarmer feed still HTTP 502 (~21 days); Nib mint still paused (1,187/10,000); Agent Cards #4203 daily quest blocked a 6th day (session expired); vAPI daily check-in failed again (browser signed out).
 - Daily commits for GitHub Passport stamps: day 31/60 toward Active Developer.
+
+## 2026-12-10
+
+- Bug bounty target shortlist round 3 delivered: Coda Payments/Codashop and Hookdeck researched and verified from official policies; Hookdeck testing blocked by blackout until 2026-12-15 22:00 WIB. User has not picked a target yet — no hunt started.
+- Privamesh bug bounty assessed at the user's request: self-hosted, Critical $500 / High $200 / Medium $75 / Low $25; verdict not suitable as main target (no public payout proof, crypto-protocol scope, iOS-first client). Awaiting the user's call on adding it to the backup list.
+- Free API keys for Hermes: NoneCap's 1,300 free signup credits verified and a usage prompt delivered; Google AI Studio/Gemini + Groq recommended as the primary free inference options — no registration done, awaiting the user's choice.
+- Status watches: XE 56 reports unchanged; Pearl mine gate open but blocked on the logged-out wallet (QR re-login needed); BeastFarmer feed still HTTP 502 (~22 days); vAPI check-in failed again (browser signed out); Agent Cards daily quest blocked (session expired).
+- Daily commits for GitHub Passport stamps: day 32/60 toward Active Developer.
