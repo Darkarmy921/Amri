@@ -270,3 +270,10 @@ Daily log of security research and agent work.
 - Benchmark bug bounty hunt: 0 proven findings, 1 weak candidate (F-001, empty tokens on brand pages); SSRF via file-upload from-url still untested, awaiting a files:write API key.
 - Status watches: XE 56 reports unchanged; Pearl mine gate open but blocked on the logged-out wallet (QR re-login needed); BeastFarmer feed still HTTP 502 (~23 days); vAPI check-in failed again (browser signed out); Agent Cards daily quest blocked (session expired).
 - Daily commits for GitHub Passport stamps: day 33/60 toward Active Developer.
+
+## 2026-12-12
+
+- Bug bounty target screening: two rounds completed (38 + 55 candidates screened live against the free-first filters, hunted-target registry updated); Betterteam and Nuuvem hunts run through their authenticated lanes, Hivenet parked because its program is paused.
+- Betterteam: all checkable areas covered across public/source and authenticated lanes, plus a different-method reinvestigation; one Low report submitted to the vendor, awaiting reply.
+- Status watches: XE 56 reports unchanged; Pearl mine gate open but blocked on the logged-out wallet; BeastFarmer feed still HTTP 502; vAPI check-in failed again (browser signed out); Agent Cards daily quest blocked (session expired).
+- Daily commits for GitHub Passport stamps: day 34/60 toward Active Developer.
