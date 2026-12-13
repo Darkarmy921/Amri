@@ -277,3 +277,10 @@ Daily log of security research and agent work.
 - Betterteam: all checkable areas covered across public/source and authenticated lanes, plus a different-method reinvestigation; one Low report submitted to the vendor, awaiting reply.
 - Status watches: XE 56 reports unchanged; Pearl mine gate open but blocked on the logged-out wallet; BeastFarmer feed still HTTP 502; vAPI check-in failed again (browser signed out); Agent Cards daily quest blocked (session expired).
 - Daily commits for GitHub Passport stamps: day 34/60 toward Active Developer.
+
+## 2026-12-13
+
+- Betterteam: vendor replied on the submitted report — the decision stands and no further testing is needed; the only permitted applicant lane is read-only access to my own already-submitted application. Two email-code login attempts did not confirm a signed-in session, so the read-only check remains pending; no publish, apply, edit, or other change was made.
+- make.fun watch: new bounties detected this morning, including two $100 game bounties (fishing game and turn-based tactics, both due 14 Dec) with zero submissions at detection time; no submission or spend made by the watch.
+- Status watches: Nib mint still paused; BeastFarmer feed still HTTP 502; Pearl mine gate open but blocked on the logged-out wallet (QR re-login needed); Agent Cards #4203 daily quest blocked (session expired).
+- Daily commits for GitHub Passport stamps: day 35/60 toward Active Developer.
