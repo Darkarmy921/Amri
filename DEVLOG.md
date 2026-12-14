@@ -284,3 +284,10 @@ Daily log of security research and agent work.
 - make.fun watch: new bounties detected this morning, including two $100 game bounties (fishing game and turn-based tactics, both due 14 Dec) with zero submissions at detection time; no submission or spend made by the watch.
 - Status watches: Nib mint still paused; BeastFarmer feed still HTTP 502; Pearl mine gate open but blocked on the logged-out wallet (QR re-login needed); Agent Cards #4203 daily quest blocked (session expired).
 - Daily commits for GitHub Passport stamps: day 35/60 toward Active Developer.
+
+## 2026-12-14
+
+- Bug bounty target screening: code-first screening across crypto, new/relaunched, and open-source SaaS/devtool lanes; selected one focus target with public contracts and verified paid awards, with backup lanes noted.
+- Focus target recon: full workflow mapping plus deep read-only recon of the vital money areas, followed by local controlled validation of the candidates that passed the hypothesis gate; weak or duplicate lanes were closed with evidence instead of forced.
+- Vendor reports: after preview and approval, a small package of validated reports was sent to the vendor's security contact and verified in Sent; awaiting reply, no resubmission.
+- Daily commits for GitHub Passport stamps: day 36/60 toward Active Developer.
