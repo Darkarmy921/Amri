@@ -291,3 +291,10 @@ Daily log of security research and agent work.
 - Focus target recon: full workflow mapping plus deep read-only recon of the vital money areas, followed by local controlled validation of the candidates that passed the hypothesis gate; weak or duplicate lanes were closed with evidence instead of forced.
 - Vendor reports: after preview and approval, a small package of validated reports was sent to the vendor's security contact and verified in Sent; awaiting reply, no resubmission.
 - Daily commits for GitHub Passport stamps: day 36/60 toward Active Developer.
+
+## 2026-12-15
+
+- Flux bug bounty: report submitted after local end-to-end testing; vendor triaged it as a duplicate of an earlier report, mechanism acknowledged. No reward.
+- BrainChain: remaining surfaces re-checked (rounds 2-3); no new submit-ready candidate, held items stay held, watches for testnet and live events continue.
+- Z-Text: started as the next quiet target; app identity and PIN flow tested on device, encrypted backup file verified unreadable, no candidate yet.
+- Daily commits for GitHub Passport stamps: day 37/60 toward Active Developer.
