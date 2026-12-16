@@ -298,3 +298,9 @@ Daily log of security research and agent work.
 - BrainChain: remaining surfaces re-checked (rounds 2-3); no new submit-ready candidate, held items stay held, watches for testnet and live events continue.
 - Z-Text: started as the next quiet target; app identity and PIN flow tested on device, encrypted backup file verified unreadable, no candidate yet.
 - Daily commits for GitHub Passport stamps: day 37/60 toward Active Developer.
+## 2026-12-16
+
+- Bug bounty: finished screening and local validation rounds on the current targets; parked one target pending its next release and moved focus to a fresh-feature lane, closing weak or duplicate lanes with evidence instead of forcing them.
+- Bug bounty reporting: a validated report was submitted through the platform after preview and approval and is awaiting triage; a separate report was closed as a duplicate, so no resubmission or disclosure.
+- make.fun and status watches: overnight bounty scan found no new free round meeting the rank-1 reward threshold worth entering; daily check-in watch remains blocked on a signed-out session, with no claim or spend made.
+- Daily commits for GitHub Passport stamps: day 38/60 toward Active Developer.
