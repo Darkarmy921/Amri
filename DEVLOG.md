@@ -304,3 +304,10 @@ Daily log of security research and agent work.
 - Bug bounty reporting: a validated report was submitted through the platform after preview and approval and is awaiting triage; a separate report was closed as a duplicate, so no resubmission or disclosure.
 - make.fun and status watches: overnight bounty scan found no new free round meeting the rank-1 reward threshold worth entering; daily check-in watch remains blocked on a signed-out session, with no claim or spend made.
 - Daily commits for GitHub Passport stamps: day 38/60 toward Active Developer.
+
+## 2026-12-17
+
+- Bug bounty target screening: assessed 39 European candidates across platform, direct-company, and open-source lanes; ranked a shortlist and started working the queue one target at a time.
+- Authorized testing setup: read the program policies and prepared test fixtures for the first targets; fixture blockers were raised with platform support and are awaiting replies, with no submission made on those lanes yet.
+- Triage and status watches: several earlier reports were closed as known/duplicate with no reward, so outcomes were recorded with no resubmission or dispute; overnight bounty scans found no free round meeting the entry threshold, and the daily check-in remains signed out with no claim or spend made.
+- Daily commits for GitHub Passport stamps: day 39/60 toward Active Developer.
