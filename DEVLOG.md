@@ -265,7 +265,7 @@ Daily log of security research and agent work.
 
 ## 2026-12-11
 
-- KlickTipp free hunt round 8 closed: the unauthenticated surface is now fully mapped — 6 POST service gates (kt-email editor-import, email/sms automation and notification settings-retrieve, kt-hubspot lists-retrieve) all return 401 Bearer token required; 0 findings after 8 rounds, free unauthenticated lane exhausted.
+- KlickTipp free hunt round 8 closed: the unauthenticated surface is now fully mapped — 6 POST service gates (kt-email editor-import, email/sms automation and notification settings-retrieve, kt-hubspot lists-retrieve) all return 401 Bearer <redacted> required; 0 findings after 8 rounds, free unauthenticated lane exhausted.
 - Piano (piano.io) bug bounty: program confirmed non-public — a friend received $300 for a validated finding; scope-confirmation email sent to security@piano.io, awaiting reply before any testing.
 - Benchmark bug bounty hunt: 0 proven findings, 1 weak candidate (F-001, empty tokens on brand pages); SSRF via file-upload from-url still untested, awaiting a files:write API key.
 - Status watches: XE 56 reports unchanged; Pearl mine gate open but blocked on the logged-out wallet (QR re-login needed); BeastFarmer feed still HTTP 502 (~23 days); vAPI check-in failed again (browser signed out); Agent Cards daily quest blocked (session expired).
@@ -318,3 +318,10 @@ Daily log of security research and agent work.
 - Fixture and support follow-up: a vendor support reply confirmed retail sign-ups are currently disabled with no researcher fixture offered, so that target stays parked without a usable test account; another report remains awaiting triage with no action needed.
 - Status watches: overnight bounty scans found no new free round meeting the entry threshold, the daily check-in remains signed out with no claim made, and a mining watch passed its gate but was held because the wallet balance was below the safety minimum, so no transaction was sent.
 - Daily commits for GitHub Passport stamps: day 40/60 toward Active Developer.
+
+## 2026-12-19
+
+- European target work: finished screening rounds and started recon on a Belgian gift-card program; test-fixture orders were placed through a European connection but no confirmation email arrived, so resubmission is paused pending a decision instead of repeating blindly. A separate inquiry about free test tenants and payout to Indonesia was sent to another Belgian vendor and is awaiting a substantive reply.
+- Platform target testing: activated a free-plan test fixture and ran business-logic lanes (plan gates, copy/share seams, quota counting); the lanes tested held as designed or closed as not reportable, test artifacts were cleaned up, and the free quota stayed intact. Remaining lanes need an explicit decision before any quota is spent.
+- Report outcomes and watches: one earlier report was closed by the vendor as intended behaviour with no reward, so that target is parked; overnight bounty scans found no new free round meeting the entry threshold, the daily check-in remains signed out with no claim made, and the card-game daily run stayed blocked on an expired session with no spend.
+- Daily commits for GitHub Passport stamps: day 41/60 toward Active Developer.
