@@ -330,3 +330,10 @@ Daily log of security research and agent work.
 
 - YesWeHack target screening and business-logic recon on a European retail program; fixture account created.
 - Monitoring watches running: free mints, mining gate, bounty boards.
+
+## 2026-12-21
+
+- Business-logic hunt wrap-up: finished validating a candidate with clean control accounts, submitted one report that is now awaiting triage, and held the supporting observations back as an addendum instead of sending a second report.
+- New-target screening: ran a strict free-fixture screening round across 23 candidates with no clean pass, then started recon on a UK code-review program; the welcome-credit invariant held across disconnect and a second organization, with no candidate yet and no spend.
+- Status watches: overnight bounty scans found no new free round meeting the entry threshold, and the daily check-in remains signed out with no claim made.
+- Daily commits for GitHub Passport stamps: day 43/60 toward Active Developer.
