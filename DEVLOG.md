@@ -337,3 +337,10 @@ Daily log of security research and agent work.
 - New-target screening: ran a strict free-fixture screening round across 23 candidates with no clean pass, then started recon on a UK code-review program; the welcome-credit invariant held across disconnect and a second organization, with no candidate yet and no spend.
 - Status watches: overnight bounty scans found no new free round meeting the entry threshold, and the daily check-in remains signed out with no claim made.
 - Daily commits for GitHub Passport stamps: day 43/60 toward Active Developer.
+
+## 2026-12-22
+
+- European retail bug-bounty program: created free test fixtures for two regional shops with the required marker; normal cart, shipping-threshold, and invalid-coupon lanes behaved as designed, while loyalty and voucher lanes are paused pending email verification and a loyalty-service outage.
+- Target rotation: closed one DeFi protocol round as dry after lens rotation with no reportable candidate, then ran business-logic and generic phases on a credit-calling service with two free fixtures; cross-account, token-scope, and input-escaping controls held, and one low-severity report was submitted and is awaiting triage.
+- New direct-company target: screening found no clean pass, so started the strongest conditional candidate; first test workspace is live in a time-boxed sandbox with no spend, and cross-tenant testing is next once the second workspace is ready.
+- Daily commits for GitHub Passport stamps: day 44/60 toward Active Developer.
