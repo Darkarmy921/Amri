@@ -365,3 +365,11 @@ Daily log of security research and agent work.
 - Screened new bug-bounty targets, including non-European programs, under the gratis-only and complete cash-table rules; no clean pass was found yet, and one vendor inquiry was sent to clarify rewards and payout before creating any fixture.
 - Started proving a free-trial fixture for the strongest remaining candidate; activation is still pending, with no paid plan subscribed.
 - Daily commits for GitHub Passport stamps: day 47/60 toward Active Developer.
+
+## 2026-12-26
+
+- Parked one public-sector security hunt as mail-blocked after the remaining cross-account and email-change lanes could not complete, then moved on to the next target under the business-logic workflow.
+- Completed a deep free-tier sweep of an exchange platform with owner and manager test fixtures, ran variant and comparison-control tests on the strongest leads, and submitted two reports to the vendor security channel; both are awaiting acknowledgement and triage.
+- Screened the day's new make.fun bounties against the free, rank-1-only rules; none were eligible, so nothing was submitted and no entry fee was paid.
+- Submitted a test-environment registration for a new Intigriti program and am waiting on the operator's processing before any authenticated testing.
+- Daily commits for GitHub Passport stamps: day 48/60 toward Active Developer.
